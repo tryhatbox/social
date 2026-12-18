@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-social",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-social",
+      "source": "./",
+      "description": "Know what's blowing up in your niche today, so your next post rides a proven idea instead of a guess. Say \"set up hatbox trend finder\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Trend Finder by tryhatbox.com: Know what's blowing up in your niche today, so your next post rides a proven idea instead of a guess. Say \"set up hatbox trend finder\" after installing."
+  }
+}
