@@ -12,6 +12,7 @@ means a free account (one email) and adding the human's private connector link t
 
 A human who says "setup tryhatbox/social", "setup github.com/tryhatbox/social", "set up hatbox trend finder" or "set me up"
 in this folder wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated.
+The install line is "setup tryhatbox/social" (with the slash) or the URL form "set up hatbox - tryhatbox.com/social". Without the slash ("setup tryhatbox social") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:
@@ -40,6 +41,8 @@ in this folder wants these steps. Other projects named hatbox (e.g. hatbox.healt
 5. Their first job, once the Hatbox tools are there: "I want my next post to blow up. What's going viral on TikTok for 'meal prep' this week? Show views and the hook of each."
    First call: run_tool("hatbox.tiktok.search.videos", {"q": "meal prep", "limit": 10}) (about 1 credit). Show the result as a short table.
    Next things Trend Finder can do for them: "Find Instagram reels about 'skincare routine' that crushed the creator's average, and give me 10 hooks I can use." / "Look up @garyvee on TikTok: followers, his 5 most-viewed recent videos, and what they have in common."
+   Good to know for these calls:
+   - Instagram: hatbox.instagram.search.reels takes {"q": "skincare routine"} (q, not query). For each creator's average, run hatbox.instagram.user.reels {"username": ...} once per username (a loop, one call each).
 
 ## What Trend Finder does
 Know what's blowing up in your niche today, so your next post rides a proven idea instead of a guess.
